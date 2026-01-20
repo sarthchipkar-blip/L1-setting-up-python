@@ -1,0 +1,5 @@
+start
+declare 1 and 2 variables
+sum = 1+2
+display sum
+stop
